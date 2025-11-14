@@ -48,4 +48,4 @@ This repository contains the second phase of the AI foundations course, focusing
 - **Performance Evaluation**: Analyze algorithm convergence and agent performance across multiple environments
 - **Stochastic Environments**: Work with non-deterministic action outcomes and probabilistic transitions
 
-**Technologies**: Python, NumPy, Matplotlib for visualization
+**Technologies**: Python, PyGame, NumPy
